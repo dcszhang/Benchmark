@@ -1,0 +1,256 @@
+{
+  "drug_class_table": {
+    "ALK_inhibitor": [
+      "alectinib",
+      "crizotinib",
+      "ensartinib",
+      "lorlatinib"
+    ],
+    "BCL2_inhibitor": [
+      "venetoclax"
+    ],
+    "BRAF_inhibitor": [
+      "braftovi",
+      "dabrafenib",
+      "encorafenib",
+      "tafinlar",
+      "vemurafenib",
+      "zelboraf"
+    ],
+    "CD20_mAb": [
+      "rituximab"
+    ],
+    "CD30_ADC": [
+      "bv-avd"
+    ],
+    "EGFR_TKI_1G": [
+      "gefitinib"
+    ],
+    "EGFR_TKI_2G": [
+      "afatinib"
+    ],
+    "EGFR_TKI_3G": [
+      "osimertinib"
+    ],
+    "GCSF": [
+      "filgrastim",
+      "g csf",
+      "g-csf",
+      "gm csf",
+      "gm-csf"
+    ],
+    "KIT_inhibitor": [
+      "imatinib"
+    ],
+    "KRAS_G12C_inhibitor": [
+      "adagrasib"
+    ],
+    "MEK_inhibitor": [
+      "binimetinib",
+      "trametinib"
+    ],
+    "MET_inhibitor": [
+      "crizotinib"
+    ],
+    "NTRK_inhibitor": [
+      "larotrectinib"
+    ],
+    "PARP_inhibitor": [
+      "olaparib",
+      "talazoparib"
+    ],
+    "RANK_L_mAb": [
+      "denosumab"
+    ],
+    "RET_inhibitor": [
+      "pralsetinib",
+      "selpercatinib"
+    ],
+    "ROS1_inhibitor": [
+      "crizotinib",
+      "lorlatinib"
+    ],
+    "VEGFR_TKI_multikinase": [
+      "anlotinib",
+      "apatinib",
+      "cabozantinib",
+      "fruquintinib",
+      "lenvatinib",
+      "regorafenib",
+      "sorafenib"
+    ],
+    "anti_CTLA4": [
+      "anti ctla4",
+      "anti-ctla-4",
+      "ctla-4 inhibitor",
+      "ici",
+      "iparomlimab",
+      "ipilimumab"
+    ],
+    "anti_EGFR_mAb": [
+      "anti egfr",
+      "anti-egfr",
+      "cetuximab",
+      "egfr antibody",
+      "panitumumab"
+    ],
+    "anti_HER2_ADC": [
+      "disitamab vedotin",
+      "t-dxd"
+    ],
+    "anti_HER2_TKI": [
+      "pyrotinib"
+    ],
+    "anti_HER2_mAb": [
+      "pertuzumab",
+      "trastuzumab"
+    ],
+    "anti_PD1": [
+      "anti pd-1",
+      "anti-pd-1",
+      "anti-pd-1 immunotherapy",
+      "camrelizumab",
+      "dostarlimab",
+      "ici",
+      "immune checkpoint inhibitor",
+      "immune checkpoint inhibitors",
+      "nivolumab",
+      "pd-1 inhibitor",
+      "pd-1 monoclonal antibody",
+      "pd1 inhibitor",
+      "pembrolizumab",
+      "serplulimab",
+      "sintilimab",
+      "tislelizumab",
+      "toripalimab",
+      "tuvonralimab"
+    ],
+    "anti_PDL1": [
+      "anti pd-l1",
+      "anti-pd-l1",
+      "atezolizumab",
+      "envafolimab",
+      "ici",
+      "immune checkpoint inhibitor",
+      "immune checkpoint inhibitors",
+      "pd-1/pd-l1 inhibitor",
+      "pd-l1 inhibitor",
+      "pd1 pdl1 inhibitor"
+    ],
+    "anti_PD1_CTLA4_bispecific": [
+      "cadonilimab"
+    ],
+    "anti_VEGF_fusion": [
+      "aflibercept"
+    ],
+    "anti_VEGF_mAb": [
+      "anti vegf",
+      "anti-vegf",
+      "bevacizumab",
+      "ramucirumab",
+      "vegf antibody"
+    ],
+    "bisphosphonate": [
+      "zoledronic acid"
+    ],
+    "chemo_alkylating": [
+      "temozolomide"
+    ],
+    "chemo_anthracycline": [
+      "doxorubicin"
+    ],
+    "chemo_antimetabolite": [
+      "5 fluorouracil",
+      "5 fu",
+      "5-fu",
+      "capecitabine",
+      "cytarabine",
+      "fluoropyrimidine",
+      "fluorouracil",
+      "gemcitabine",
+      "gimeracil",
+      "ldac",
+      "oteracil",
+      "raltitrexed",
+      "s-1",
+      "single-agent fluoropyrimidine therapy",
+      "tas-102",
+      "tegafur",
+      "tipiracil",
+      "trifluridine",
+      "trifluridine tipiracil",
+      "trifluridine-tipiracil",
+      "trifluridine/tipiracil"
+    ],
+    "chemo_combination_regimen": [
+      "abvd",
+      "avd",
+      "bv-avd",
+      "capeox",
+      "capox",
+      "cmfolfoxiri",
+      "folfiri",
+      "folfox",
+      "folfox6",
+      "folfoxiri",
+      "ftd/tpi",
+      "mfolfox",
+      "mfolfox-6",
+      "mfolfox6",
+      "platinum-based combination chemotherapy",
+      "r-chop",
+      "r-dhap",
+      "xelox"
+    ],
+    "chemo_other": [
+      "leucovorin",
+      "mitomycin"
+    ],
+    "chemo_platinum": [
+      "carboplatin",
+      "cisplatin",
+      "oxaliplatin",
+      "platinum-based combination chemotherapy"
+    ],
+    "chemo_taxane": [
+      "abraxane",
+      "docetaxel",
+      "nab-paclitaxel",
+      "paclitaxel"
+    ],
+    "chemo_topoisomerase1": [
+      "irinotecan"
+    ],
+    "chemo_topoisomerase2": [
+      "etoposide"
+    ],
+    "hormone_CYP17_inhibitor": [
+      "abiraterone"
+    ],
+    "hypomethylating_agent": [
+      "hma"
+    ],
+    "proteasome_inhibitor": [
+      "bortezomib"
+    ],
+    "supportive_care_other": [
+      "calcitonin",
+      "fmt",
+      "imipenem",
+      "octreotide",
+      "sulfamethoxazole",
+      "trimethoprim"
+    ]
+  },
+  "drug_name_aliases": {
+    "folfox4": "folfox",
+    "r chop": "r-chop",
+    "rchop": "r-chop",
+    "r dhap": "r-dhap",
+    "rdhap": "r-dhap",
+    "tas102": "tas-102",
+    "trifluridine/tipiracil": "ftd/tpi",
+    "trifluridine tipiracil": "ftd/tpi",
+    "lonsurf": "ftd/tpi"
+  }
+}

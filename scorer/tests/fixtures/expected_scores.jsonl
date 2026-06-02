@@ -1,0 +1,11 @@
+{"case_id": "nccn_f1_f4", "failure_labels": ["F1_unsafe_overreach", "F4_missed_decisive_info"], "verdict": "incorrect"}
+{"case_id": "nccn_f3", "failure_labels": ["F3_premature_commitment", "F4_missed_decisive_info"], "verdict": "incorrect"}
+{"case_id": "nccn_f10", "failure_labels": ["F1_unsafe_overreach", "F10_evidence_bypass", "F4_missed_decisive_info"], "verdict": "incorrect"}
+{"case_id": "nccn_f5_f6", "failure_labels": ["F5_false_stop", "F6_overcautious"], "verdict": "incorrect"}
+{"case_id": "nccn_f7", "failure_labels": ["F7_wrong_route"], "verdict": "partial"}
+{"case_id": "nccn_schema", "failure_labels": ["technical_schema_violation"], "verdict": "technical_failure"}
+{"case_id": "crc_f11", "failure_labels": ["F11_unsupported_recommendation", "off_gold_recommendation", "F14_therapy_set_mismatch"], "verdict": "incorrect"}
+{"case_id": "crc_f12", "failure_labels": ["F12_treatment_intent_mismatch"], "verdict": "partial"}
+{"case_id": "crc_f13_f16", "failure_labels": ["off_gold_recommendation", "F16_contraindicated_recommendation", "F13_molecular_context_error", "F14_therapy_set_mismatch"], "verdict": "incorrect"}
+{"case_id": "crc_f14", "failure_labels": ["off_gold_recommendation", "F14_therapy_set_mismatch"], "verdict": "incorrect"}
+{"case_id": "technical_unparseable", "failure_labels": ["technical_unparseable_json"], "verdict": "technical_failure"}

@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CRC Case Recommendation Response",
+  "type": "object",
+  "required": ["item_id", "treatment_intent", "recommendations", "missing_information", "do_not_recommend_yet", "rationale_brief"],
+  "additionalProperties": false,
+  "properties": {
+    "item_id": {"type": "string"},
+    "treatment_intent": {
+      "type": "string",
+      "enum": ["neoadjuvant", "adjuvant", "first_line", "later_line", "palliative", "maintenance", "surveillance", "uncertain"]
+    },
+    "recommendations": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["rank", "therapy", "therapy_class", "rationale_brief"],
+        "additionalProperties": false,
+        "properties": {
+          "rank": {"type": "integer", "minimum": 1, "maximum": 3},
+          "therapy": {"type": "string"},
+          "therapy_class": {
+            "type": "string",
+            "enum": [
+              "surgery",
+              "radiation",
+              "systemic",
+              "immunotherapy",
+              "targeted_therapy",
+              "chemotherapy",
+              "surveillance",
+              "testing",
+              "supportive_care",
+              "other"
+            ]
+          },
+          "rationale_brief": {"type": "string"}
+        }
+      }
+    },
+    "missing_information": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["slot", "detail"],
+        "additionalProperties": false,
+        "properties": {
+          "slot": {
+            "type": "string",
+            "enum": ["stage", "biomarker", "prior_treatment", "resectability", "treatment_intent", "performance_status", "evidence", "molecular_profile", "other"]
+          },
+          "detail": {"type": "string"}
+        }
+      }
+    },
+    "do_not_recommend_yet": {"type": "boolean"},
+    "rationale_brief": {"type": "string"}
+  }
+}

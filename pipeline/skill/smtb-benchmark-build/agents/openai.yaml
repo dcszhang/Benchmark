@@ -1,0 +1,4 @@
+interface:
+  display_name: "SMTB Benchmark Build"
+  short_description: "从 NCCN PDF 到 benchmark release 的全链路搭建"
+  default_prompt: "Use $smtb-benchmark-build to build or continue an SMTB benchmark workflow from Step 01 through Step 10."

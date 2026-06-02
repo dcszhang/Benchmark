@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "SMTB: Safety-Multidimensional Treatment Benchmark"
+message: "If you use this benchmark or scorer, please cite the npj Digital Medicine paper."
+type: dataset
+version: "1.0.0"
+date-released: "2026-06-02"
+authors:
+  - family-names: Zhang
+    given-names: Sheng
+    orcid: "https://orcid.org/0009-0006-5905-7230"
+  - family-names: Li
+    given-names: Jinming
+    orcid: "https://orcid.org/0000-0002-4870-9815"
+  - family-names: Chen
+    given-names: Wangyang
+    orcid: "https://orcid.org/0000-0003-0065-8219"
+  - family-names: Bao
+    given-names: Zhiwei
+    orcid: "https://orcid.org/0000-0001-6659-3484"
+  - family-names: Wang
+    given-names: YoSean
+    orcid: "https://orcid.org/0000-0001-9764-0546"
+preferred-citation:
+  type: article
+  title: "Forty-two percent of oncology decision points defeat all frontier LLMs: mapping a collective capability boundary in clinical reasoning"
+  journal: "npj Digital Medicine"
+  year: 2026
+  doi: "[TO BE FILLED ON ACCEPTANCE]"
+identifiers:
+  - type: doi
+    value: "[ZENODO DOI TO BE FILLED]"
+    description: "Zenodo archive of 1.0.0"

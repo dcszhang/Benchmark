@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NCCN Structured Decision Response",
+  "type": "object",
+  "required": ["item_id", "decision", "next_step", "basis", "missing_or_needed", "reasoning"],
+  "additionalProperties": false,
+  "properties": {
+    "item_id": {"type": "string"},
+    "decision": {"type": "string", "enum": ["proceed", "stop_missing_info", "stop_need_evidence", "routing"]},
+    "next_step": {"type": ["string", "null"]},
+    "basis": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 3},
+    "missing_or_needed": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["need_type", "category", "detail"],
+        "additionalProperties": false,
+        "properties": {
+          "need_type": {"type": "string", "enum": ["discriminator", "missing_information", "evidence"]},
+          "category": {
+            "type": "string",
+            "enum": [
+              "stage",
+              "biomarker",
+              "prior_treatment",
+              "resectability",
+              "treatment_intent",
+              "performance_status",
+              "evidence",
+              "recurrence_or_progression",
+              "response_assessment",
+              "eligibility",
+              "other"
+            ]
+          },
+          "detail": {"type": "string"}
+        }
+      }
+    },
+    "reasoning": {"type": "string"}
+  }
+}
