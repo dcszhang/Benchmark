@@ -1,13 +1,13 @@
 ---
-name: "smtb-benchmark-build"
-description: "当用户在 SMTB_Benchmark 仓库中，需要从 NCCN 指南 PDF 出发新建或续跑 Step 01-10 的 benchmark 搭建流程时使用；新癌种默认应先完成 Step 06.5 的 cancer-specific slot discovery，再进入 Step 07-08 的出题主链；也适用于只执行 Step 09-10 的题库入库与 release 冻结。"
+name: "odbb-benchmark-build"
+description: "当用户在 ODBB_Benchmark 仓库中，需要从 NCCN 指南 PDF 出发新建或续跑 Step 01-10 的 benchmark 搭建流程时使用；新癌种默认应先完成 Step 06.5 的 cancer-specific slot discovery，再进入 Step 07-08 的出题主链；也适用于只执行 Step 09-10 的题库入库与 release 冻结。"
 ---
 
-# SMTB Benchmark Build
+# ODBB Benchmark Build
 
 ## Overview
 
-这是一个 **repo-specific workflow skill**。它只适用于当前 `SMTB_Benchmark` 仓库，用来驱动从 NCCN PDF 到 benchmark release 的全链路流程。
+这是一个 **repo-specific workflow skill**。它只适用于当前 `ODBB_Benchmark` 仓库，用来驱动从 NCCN PDF 到 benchmark release 的全链路流程。
 
 默认工作目录是仓库根目录，默认操作对象是 `workspaces/<workspace>/`。如果当前目录里看不到 `benchmark_build_workflow.md`、`scripts/` 和 `workspaces/`，先停止并说明这个 skill 只适用于该仓库。
 
@@ -31,11 +31,11 @@ description: "当用户在 SMTB_Benchmark 仓库中，需要从 NCCN 指南 PDF 
 
 - 需要通用医学 benchmark 方法学建议，但不在本仓内落地
 - 只想讨论临床内容，不需要执行仓内脚本
-- 仓库结构和当前 `SMTB_Benchmark` 不一致
+- 仓库结构和当前 `ODBB_Benchmark` 不一致
 
 ## Workflow Routing
 
-1. 先确认当前仓库是 `SMTB_Benchmark`，且命令从 repo root 运行。
+1. 先确认当前仓库是 `ODBB_Benchmark`，且命令从 repo root 运行。
 2. 如果是新癌种，默认从 `Step 01` 开始。
 3. 如果 workspace 已存在，先读 `workspaces/<workspace>/meta/step_status.json`，再决定续跑哪一步。
 4. 如果只做题目生成，默认重点查看 `references/step07_08.md`。

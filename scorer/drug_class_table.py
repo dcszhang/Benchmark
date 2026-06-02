@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Runtime drug-class helper for the SMTB deterministic scorer."""
+"""Runtime drug-class helper for the ODBB deterministic scorer."""
 
 from __future__ import annotations
 

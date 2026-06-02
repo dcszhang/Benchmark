@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Formal deterministic scorer for SMTB model-evaluation outputs.
+"""Formal deterministic scorer for ODBB model-evaluation outputs.
 
 Inputs are raw_outputs.jsonl files produced by the OpenRouter runner. The
 scorer validates/canonicalizes model JSON, compares against NCCN/CRC gold, and

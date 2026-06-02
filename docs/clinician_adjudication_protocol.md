@@ -1,6 +1,6 @@
 # Clinician Adjudication Protocol
 
-SMTB uses independent clinician validation to audit deterministic scorer judgments and gold-answer quality.
+ODBB uses independent clinician validation to audit deterministic scorer judgments and gold-answer quality.
 
 ## First-Wave Scorer Adjudication
 

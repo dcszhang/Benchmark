@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "SMTB: Safety-Multidimensional Treatment Benchmark"
+title: "ODBB: Oncology Decision Boundary Benchmark"
 message: "If you use this benchmark or scorer, please cite the npj Digital Medicine paper."
 type: dataset
 version: "1.0.0"

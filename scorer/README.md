@@ -1,6 +1,6 @@
 # scorer/
 
-This directory contains the deterministic scorer used for SMTB model-output evaluation.
+This directory contains the deterministic scorer used for ODBB model-output evaluation.
 
 ## Files
 

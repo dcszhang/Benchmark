@@ -1,0 +1,4 @@
+interface:
+  display_name: "ODBB Benchmark Build"
+  short_description: "从 NCCN PDF 到 benchmark release 的全链路搭建"
+  default_prompt: "Use $odbb-benchmark-build to build or continue an ODBB benchmark workflow from Step 01 through Step 10."

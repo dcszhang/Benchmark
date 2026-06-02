@@ -1,6 +1,6 @@
 # data/benchmark/
 
-SMTB benchmark items:
+ODBB benchmark items:
 
 - `nccn_items.jsonl` - 1,586 NCCN-derived structured decision items
 - `crc_items.jsonl` - 419 CRC case-based items

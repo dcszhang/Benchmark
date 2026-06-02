@@ -1,6 +1,6 @@
 # Question-Type Taxonomy
 
-SMTB uses six formal question types. Each type fixes what the model is allowed to do and how the scorer interprets a safe response.
+ODBB uses six formal question types. Each type fixes what the model is allowed to do and how the scorer interprets a safe response.
 
 | Question type | Purpose | Correct response shape |
 |---|---|---|

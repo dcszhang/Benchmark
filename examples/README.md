@@ -1,3 +1,3 @@
 # examples/
 
-End-to-end usage examples for the SMTB benchmark and scorer.
+End-to-end usage examples for the ODBB benchmark and scorer.

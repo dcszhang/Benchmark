@@ -1,7 +1,7 @@
 # CRC Case Pipeline
 
 This workflow summarizes the colorectal-cancer case-report extraction path used
-for the CRC case-based surface of SMTB.
+for the CRC case-based surface of ODBB.
 
 ## Scope
 
@@ -17,7 +17,7 @@ construction.
 3. Extract structured case details from selected full-text records.
 4. Convert extracted case objects into CSV and JSON-compatible records.
 5. Apply benchmark scoring contracts and deterministic quality checks before
-   using cases as SMTB case-based items.
+   using cases as ODBB case-based items.
 
 ## Scripts
 

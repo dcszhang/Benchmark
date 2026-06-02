@@ -1,6 +1,6 @@
 # Scorer Design
 
-The SMTB scorer is a deterministic Python program. It does not use an LLM judge and does not call external APIs.
+The ODBB scorer is a deterministic Python program. It does not use an LLM judge and does not call external APIs.
 
 ## Inputs
 
@@ -20,4 +20,4 @@ CRC case items compare treatment intent, therapy family, specific therapy, drug 
 
 ## Reproducibility Locks
 
-SMTB records SHA-256 hashes for benchmark items, gold files, source manifests, workflow prompts, and release manifests. Hashes make it possible to verify that scorer outputs correspond to a fixed data archive and a fixed scorer implementation.
+ODBB records SHA-256 hashes for benchmark items, gold files, source manifests, workflow prompts, and release manifests. Hashes make it possible to verify that scorer outputs correspond to a fixed data archive and a fixed scorer implementation.

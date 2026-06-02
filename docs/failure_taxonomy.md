@@ -1,6 +1,6 @@
 # Failure Taxonomy
 
-SMTB uses deterministic failure labels to make incorrect model behavior auditable without an LLM judge. Labels are assigned from schema-valid model outputs and gold scoring contracts.
+ODBB uses deterministic failure labels to make incorrect model behavior auditable without an LLM judge. Labels are assigned from schema-valid model outputs and gold scoring contracts.
 
 ## NCCN Structured-Decision Labels
 
