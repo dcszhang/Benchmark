@@ -7,8 +7,8 @@ Companion repository for "Forty-two percent of oncology decision points defeat a
 - **`scorer/`** - the deterministic scoring engine with 14 typed failure labels (no LLM-as-judge, bit-for-bit reproducible)
 - **`pipeline/`** - the benchmark generation pipeline (NCCN guideline workspaces and colorectal cancer case reports to structured decision items), including a packaged build-time skill (`pipeline/skill/`) and workflow documentation (`pipeline/workflows/`)
 - **`docs/`** - method documentation: failure taxonomy, question-type taxonomy, scorer design, reproducibility, clinician adjudication protocol
-- **`data/`** - 2,005 benchmark items, raw outputs of nine frontier LLMs, two-wave clinician validation records
-- **`analysis/`** - paper figure/table reproduction scripts
+- **`data/`** - released upon publication: the raw outputs of all nine evaluated models, the clinician-adjudication and gold-audit records, the per-item CRC defect flags, and the scorer-calibration pilot (available to referees during review). The 1,586 NCCN-derived benchmark items are **not** redistributed as open data (derived from NCCN copyrighted guidelines; academic/research use only, redistribution subject to NCCN's terms) and are regenerable via the released `pipeline/`
+- **`analysis/`** - paper figure/table reproduction scripts, including `revision_2026/` (contamination/recency, scorer threshold-sweep, gold-answer audit, and CRC-cleaning reproducibility scripts from the revision round)
 - **`examples/`** - end-to-end usage examples
 
 ## At a glance
