@@ -1,0 +1,12 @@
+clinical_domain,workspaces,cases,n_distinguishing_pathways,n_missing_info,n_supporting_evidence,n_guideline_section,n_management_pathway,n_capability_a,n_capability_b,mean_accuracy_pct,zero_correct_cases,zero_correct_pct,capability_a_mean_accuracy_pct,distinguishing_pathways_mean_accuracy_pct,capability_b_mean_accuracy_pct
+Breast cancer,1,42,29,1,6,5,1,36,6,51.85,9,21.43,60.19,66.28,1.85
+Supportive care and toxicity management,8,328,225,54,16,28,5,295,33,41.09,94,28.66,44.82,53.98,7.74
+Head and neck,1,90,73,8,6,3,0,87,3,36.79,27,30.0,38.06,41.86,0.0
+Gastrointestinal,9,171,70,59,15,9,18,144,27,36.78,58,33.92,42.9,52.7,4.12
+Hematologic,16,363,222,44,7,48,42,273,90,36.46,124,34.16,46.07,50.5,7.28
+Other solid and special-population,10,152,70,41,6,23,12,117,35,30.56,67,44.08,38.65,49.84,3.49
+Genitourinary,4,87,48,28,3,2,6,79,8,30.01,31,35.63,32.63,36.11,4.17
+Cutaneous,5,73,43,13,4,3,10,60,13,29.38,23,31.51,33.89,35.14,8.55
+Gynecologic,5,101,45,39,2,8,7,86,15,27.83,34,33.66,31.91,45.19,4.44
+Thoracic,5,104,62,25,4,5,8,91,13,19.76,56,53.85,20.88,29.39,11.97
+"Screening, prevention and risk assessment",5,73,33,36,0,1,3,69,4,15.98,43,58.9,16.91,27.61,0.0

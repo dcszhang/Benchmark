@@ -1,0 +1,70 @@
+workspace_id,guideline_title,topic_id,clinical_domain,is_earlier_2025_edition,n_cases,n_distinguishing_pathways,n_missing_info,n_supporting_evidence,n_guideline_section,n_management_pathway
+breast_cancer_2025_v1,Breast Cancer (2025 v1),breast_cancer,Breast cancer,False,42,29,1,6,5,1
+basal_cell_skin_cancer_2026_v1,Basal Cell Skin Cancer (2026 v1),basal_cell_skin_cancer,Cutaneous,False,11,6,2,2,0,1
+cutaneous_melanoma_2025_v2,Melanoma: Cutaneous (2025 v2),cutaneous_melanoma,Cutaneous,False,27,19,6,0,0,2
+dfsp_2026_v2,Dermatofibrosarcoma Protuberans (2026 v2),dfsp,Cutaneous,False,5,2,0,0,3,0
+merkel_cell_carcinoma_2026_v2,Merkel Cell Carcinoma (2026 v2),merkel_cell_carcinoma,Cutaneous,False,10,1,4,0,0,5
+squamous_cell_skin_cancer_2026_v1,Squamous Cell Skin Cancer (2026 v1),squamous_cell_skin_cancer,Cutaneous,False,20,15,1,2,0,2
+ampullary_adenocarcinoma_2025_v1,Ampullary Adenocarcinoma (2025 v1),ampullary_adenocarcinoma,Gastrointestinal,False,11,2,9,0,0,0
+anal_carcinoma_2025_v1,Anal Carcinoma (2025 v1),anal_carcinoma,Gastrointestinal,False,5,0,2,1,0,2
+appendiceal_cancer_2026_v1,Appendiceal Neoplasms and Cancers (2026 v1),appendiceal_cancer,Gastrointestinal,False,13,8,5,0,0,0
+colon_cancer_2025_v1,Colon Cancer (2025 v1),colon_cancer,Gastrointestinal,False,31,6,8,8,2,7
+esophageal_egj_2026_v1,Esophageal and Esophagogastric Junction Cancers (2026 v1),esophageal_egj,Gastrointestinal,False,41,29,8,0,3,1
+gastric_cancer_2026_v1,Gastric Cancer (2026 v1),gastric_cancer,Gastrointestinal,False,15,5,5,2,0,3
+pancreatic_cancer_2025_v2,Pancreatic Adenocarcinoma (2025 v2),pancreatic_cancer,Gastrointestinal,False,23,10,8,0,3,2
+rectal_cancer_2025_v1,Rectal Cancer (2025 v1),rectal_cancer,Gastrointestinal,False,30,10,12,4,1,3
+small_bowel_adenocarcinoma_2025_v1,Small Bowel Adenocarcinoma (2025 v1),small_bowel_adenocarcinoma,Gastrointestinal,False,2,0,2,0,0,0
+kidney_cancer_2026_v1,Kidney Cancer (2026 v1),kidney_cancer,Genitourinary,False,12,4,5,0,2,1
+penile_cancer_2026_v1,Penile Cancer (2026 v1),penile_cancer,Genitourinary,False,20,12,6,0,0,2
+prostate_cancer_2026_v4,Prostate Cancer (2026 v4),prostate_cancer,Genitourinary,False,25,13,10,1,0,1
+testicular_cancer_2026_v1,Testicular Cancer (2026 v1),testicular_cancer,Genitourinary,False,30,19,7,2,0,2
+cervical_cancer_2026_v2,Cervical Cancer (2026 v2),cervical_cancer,Gynecologic,False,21,10,11,0,0,0
+gtn_2026_v2,Gestational Trophoblastic Neoplasia (2026 v2),gtn,Gynecologic,False,14,3,7,2,0,2
+uterine_neoplasms_2026_v2,Uterine Neoplasms (2026 v2),uterine_neoplasms,Gynecologic,False,35,22,8,0,5,0
+vaginal_cancer_2026_v2,Vaginal Cancer (2026 v2),vaginal_cancer,Gynecologic,False,11,2,6,0,0,3
+vulvar_cancer_2026_v2,Vulvar Cancer (2026 v2),vulvar_cancer,Gynecologic,False,20,8,7,0,3,2
+head_and_neck_2026_v1,Head and Neck Cancers (2026 v1),head_and_neck,Head and neck,False,90,73,8,6,3,0
+al_amyloidosis_2026_v1,Systemic Light Chain Amyloidosis (2026 v1),al_amyloidosis,Hematologic,False,7,2,0,0,2,3
+aml_2026_v3,Acute Myeloid Leukemia (2026 v3),aml,Hematologic,False,48,33,4,0,9,2
+b_cell_lymphomas_2026_v1,B-Cell Lymphomas (2026 v1),b_cell_lymphomas,Hematologic,False,89,63,3,5,13,5
+castleman_disease_2026_v1,Castleman Disease (2026 v1),castleman_disease,Hematologic,False,6,1,3,0,0,2
+cll_sll_2026_v2,Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (2026 v2),cll_sll,Hematologic,False,12,7,3,0,0,2
+cml_2026_v1,Chronic Myeloid Leukemia (2026 v1),cml,Hematologic,False,6,2,4,0,0,0
+hairy_cell_leukemia_2026_v2,Hairy Cell Leukemia (2026 v2),hairy_cell_leukemia,Hematologic,False,4,3,0,0,0,1
+hodgkin_lymphoma_2026_v1,Hodgkin Lymphoma (2026 v1),hodgkin_lymphoma,Hematologic,False,37,31,5,0,1,0
+mds_2026_v2,Myelodysplastic Syndromes (2026 v2),mds,Hematologic,False,15,9,4,0,1,1
+mln_eosinophilia_2026_v1,Myeloid/Lymphoid Neoplasms with Eosinophilia and Tyrosine Kinase Fusion Genes (2026 v1),mln_eosinophilia,Hematologic,False,12,8,0,0,2,2
+multiple_myeloma_2026_v4,Multiple Myeloma (2026 v4),multiple_myeloma,Hematologic,False,14,2,4,0,2,6
+pediatric_all_2026_v1,Pediatric Acute Lymphoblastic Leukemia (2026 v1),pediatric_all,Hematologic,False,18,9,5,0,0,4
+primary_cutaneous_lymphomas_2025_v1,Primary Cutaneous Lymphomas (2025 v1),primary_cutaneous_lymphomas,Hematologic,True,28,17,2,0,5,4
+primary_cutaneous_lymphomas_2026_v1,Primary Cutaneous Lymphomas (2026 v1),primary_cutaneous_lymphomas,Hematologic,False,24,9,7,0,3,5
+t_cell_lymphomas_2026_v1,T-Cell Lymphomas (2026 v1),t_cell_lymphomas,Hematologic,False,37,20,0,2,10,5
+waldenstrom_2026_v1,Waldenstrom Macroglobulinemia/Lymphoplasmacytic Lymphoma (2026 v1),waldenstrom,Hematologic,False,6,6,0,0,0,0
+aya_oncology_2026_v1,Adolescent and Young Adult (AYA) Oncology (2026 v1),aya_oncology,Other solid and special-population,False,5,2,2,0,0,1
+bone_cancer_2025_v1,Bone Cancer (2025 v1),bone_cancer,Other solid and special-population,True,29,14,7,2,3,3
+bone_cancer_2026_v2,Bone Cancer (2026 v2),bone_cancer,Other solid and special-population,False,34,12,11,4,3,4
+cancer_in_hiv_2026_v2,Cancer in People with HIV (2026 v2),cancer_in_hiv,Other solid and special-population,False,18,9,2,0,7,0
+kaposi_sarcoma_2026_v2,Kaposi Sarcoma (2026 v2),kaposi_sarcoma,Other solid and special-population,False,9,8,1,0,0,0
+occult_primary_2025_v2,Occult Primary (Cancer of Unknown Primary) (2025 v2),occult_primary,Other solid and special-population,True,16,2,6,0,8,0
+occult_primary_2026_v1,Occult Primary (Cancer of Unknown Primary) (2026 v1),occult_primary,Other solid and special-population,False,12,7,4,0,0,1
+older_adult_oncology_2025_v1,Older Adult Oncology (2025 v1),older_adult_oncology,Other solid and special-population,False,11,7,2,0,2,0
+pediatric_cns_2026_v1,Pediatric Central Nervous System Cancers (2026 v1),pediatric_cns,Other solid and special-population,False,14,7,4,0,0,3
+peritoneal_mesothelioma_2026_v2,Mesothelioma: Peritoneal (2026 v2),peritoneal_mesothelioma,Other solid and special-population,False,4,2,2,0,0,0
+breast_risk_reduction_2025_v1,Breast Cancer Risk Reduction (2025 v1),breast_risk_reduction,"Screening, prevention and risk assessment",True,21,10,10,0,1,0
+breast_risk_reduction_2026_v1,Breast Cancer Risk Reduction (2026 v1),breast_risk_reduction,"Screening, prevention and risk assessment",False,14,6,6,0,0,2
+genetic_familial_high_risk_2026_v1,"Genetic/Familial High-Risk Assessment: Breast, Ovarian, Pancreatic, and Prostate (2026 v1)",genetic_familial_high_risk,"Screening, prevention and risk assessment",False,14,7,6,0,0,1
+lung_cancer_screening_2026_v1,Lung Cancer Screening (2026 v1),lung_cancer_screening,"Screening, prevention and risk assessment",False,19,10,9,0,0,0
+prostate_early_detection_2026_v1,Prostate Cancer Early Detection (2026 v1),prostate_early_detection,"Screening, prevention and risk assessment",False,5,0,5,0,0,0
+cancer_related_fatigue_2025_v1,Cancer-Related Fatigue (2025 v1),cancer_related_fatigue,Supportive care and toxicity management,True,7,3,2,2,0,0
+cancer_related_fatigue_2026_v1,Cancer-Related Fatigue (2026 v1),cancer_related_fatigue,Supportive care and toxicity management,False,6,5,0,0,0,1
+distress_management_2025_v1,Distress Management (2025 v1),distress_management,Supportive care and toxicity management,False,51,31,12,4,3,1
+hematopoietic_growth_factors_2026_v3,Hematopoietic Growth Factors (2026 v3),hematopoietic_growth_factors,Supportive care and toxicity management,False,23,11,8,0,4,0
+immunotherapy_toxicity_2025_v1,Management of Immunotherapy-Related Toxicities (2025 v1),immunotherapy_toxicity,Supportive care and toxicity management,True,75,60,5,4,5,1
+immunotherapy_toxicity_2026_v1,Management of Immunotherapy-Related Toxicities (2026 v1),immunotherapy_toxicity,Supportive care and toxicity management,False,93,61,15,4,13,0
+palliative_care_2026_v1,Palliative Care (2026 v1),palliative_care,Supportive care and toxicity management,False,59,45,9,2,3,0
+tcell_engager_toxicity_2026_v2,Management of CAR T-Cell and Bispecific Antibody Toxicities (2026 v2),tcell_engager_toxicity,Supportive care and toxicity management,False,14,9,3,0,0,2
+nsclc_2026_v3,Non-Small Cell Lung Cancer (2026 v3),nsclc,Thoracic,False,74,54,11,3,3,3
+pleural_mesothelioma_2025_v1,Mesothelioma: Pleural (2025 v1),pleural_mesothelioma,Thoracic,True,7,3,4,0,0,0
+pleural_mesothelioma_2026_v2,Mesothelioma: Pleural (2026 v2),pleural_mesothelioma,Thoracic,False,7,3,3,0,0,1
+sclc_2026_v2,Small Cell Lung Cancer (2026 v2),sclc,Thoracic,False,8,2,3,1,0,2
+thymic_cancers_2026_v1,Thymomas and Thymic Carcinomas (2026 v1),thymic_cancers,Thoracic,False,8,0,4,0,2,2

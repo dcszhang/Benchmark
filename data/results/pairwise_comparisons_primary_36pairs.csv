@@ -1,0 +1,37 @@
+scoring_mode,rank_a,model_a,rank_b,model_b,is_adjacent_rank_pair,correct_a,correct_b,diff_cases,exact_two_sided_p,holm_adjusted_p,holm_significant_0_05
+primary_concept_grouped,1,Claude Sonnet 4.6,2,MiniMax M2.7,True,640,638,2,0.9743814765394581,1.0,False
+primary_concept_grouped,1,Claude Sonnet 4.6,3,GLM-5,False,640,617,23,0.37430725983603585,1.0,False
+primary_concept_grouped,1,Claude Sonnet 4.6,4,GLM-5.1,False,640,593,47,0.024457388487803655,0.3668608273170548,False
+primary_concept_grouped,1,Claude Sonnet 4.6,5,GPT-5.5,False,640,587,53,0.20375730447629667,1.0,False
+primary_concept_grouped,1,Claude Sonnet 4.6,6,Qwen 3.6-Plus,False,640,581,59,0.021063617065859297,0.33701787305374875,False
+primary_concept_grouped,1,Claude Sonnet 4.6,7,DeepSeek V4 Pro,False,640,488,152,1.3700228493340738e-08,3.562059408268592e-07,True
+primary_concept_grouped,1,Claude Sonnet 4.6,8,Gemini 2.5 Pro,False,640,434,206,3.7505012984162533e-11,1.1626554025090385e-09,True
+primary_concept_grouped,1,Claude Sonnet 4.6,9,Gemini 3.1 Pro Preview,False,640,275,365,6.099721422403448e-16,2.1958997120652413e-14,True
+primary_concept_grouped,2,MiniMax M2.7,3,GLM-5,True,638,617,21,0.37004288095903015,1.0,False
+primary_concept_grouped,2,MiniMax M2.7,4,GLM-5.1,False,638,593,45,0.14991353797137988,1.0,False
+primary_concept_grouped,2,MiniMax M2.7,5,GPT-5.5,False,638,587,51,0.11917947166377196,1.0,False
+primary_concept_grouped,2,MiniMax M2.7,6,Qwen 3.6-Plus,False,638,581,57,0.03717399679292838,0.5204359551009973,False
+primary_concept_grouped,2,MiniMax M2.7,7,DeepSeek V4 Pro,False,638,488,150,5.8385659161552805e-08,1.4012558198772673e-06,True
+primary_concept_grouped,2,MiniMax M2.7,8,Gemini 2.5 Pro,False,638,434,204,4.7512535156224445e-09,1.3303509843742845e-07,True
+primary_concept_grouped,2,MiniMax M2.7,9,Gemini 3.1 Pro Preview,False,638,275,363,8.212164672241618e-14,2.874257635284566e-12,True
+primary_concept_grouped,3,GLM-5,4,GLM-5.1,True,617,593,24,0.2641176892484509,1.0,False
+primary_concept_grouped,3,GLM-5,5,GPT-5.5,False,617,587,30,0.37407854859302603,1.0,False
+primary_concept_grouped,3,GLM-5,6,Qwen 3.6-Plus,False,617,581,36,0.09105971128019164,1.0,False
+primary_concept_grouped,3,GLM-5,7,DeepSeek V4 Pro,False,617,488,129,1.2105596987055378e-06,2.6632313371521832e-05,True
+primary_concept_grouped,3,GLM-5,8,Gemini 2.5 Pro,False,617,434,183,1.989278075598122e-09,5.768906419234554e-08,True
+primary_concept_grouped,3,GLM-5,9,Gemini 3.1 Pro Preview,False,617,275,342,1.6417943393687295e-13,5.5821007538536804e-12,True
+primary_concept_grouped,4,GLM-5.1,5,GPT-5.5,True,593,587,6,0.9033128772864263,1.0,False
+primary_concept_grouped,4,GLM-5.1,6,Qwen 3.6-Plus,False,593,581,12,0.6427005154279755,1.0,False
+primary_concept_grouped,4,GLM-5.1,7,DeepSeek V4 Pro,False,593,488,105,4.204855695633114e-05,0.0008409711391266228,True
+primary_concept_grouped,4,GLM-5.1,8,Gemini 2.5 Pro,False,593,434,159,1.1484713979825756e-07,2.641484215359924e-06,True
+primary_concept_grouped,4,GLM-5.1,9,Gemini 3.1 Pro Preview,False,593,275,318,6.879635749967861e-13,2.270279797489394e-11,True
+primary_concept_grouped,5,GPT-5.5,6,Qwen 3.6-Plus,True,587,581,6,0.8688590283852118,1.0,False
+primary_concept_grouped,5,GPT-5.5,7,DeepSeek V4 Pro,False,587,488,99,0.013245721998116355,0.22517727396797804,False
+primary_concept_grouped,5,GPT-5.5,8,Gemini 2.5 Pro,False,587,434,153,0.0011900982546569905,0.02142176858382583,True
+primary_concept_grouped,5,GPT-5.5,9,Gemini 3.1 Pro Preview,False,587,275,312,8.392275069324384e-10,2.5176825207973152e-08,True
+primary_concept_grouped,6,Qwen 3.6-Plus,7,DeepSeek V4 Pro,True,581,488,93,0.0010410324731537912,0.019779616989922033,True
+primary_concept_grouped,6,Qwen 3.6-Plus,8,Gemini 2.5 Pro,False,581,434,147,1.0970251363318084e-05,0.00023037527862967977,True
+primary_concept_grouped,6,Qwen 3.6-Plus,9,Gemini 3.1 Pro Preview,False,581,275,306,8.574391197058162e-13,2.743805183058612e-11,True
+primary_concept_grouped,7,DeepSeek V4 Pro,8,Gemini 2.5 Pro,True,488,434,54,0.0506581681016911,0.6585561853219843,False
+primary_concept_grouped,7,DeepSeek V4 Pro,9,Gemini 3.1 Pro Preview,False,488,275,213,5.690745555342325e-09,1.5365012999424277e-07,True
+primary_concept_grouped,8,Gemini 2.5 Pro,9,Gemini 3.1 Pro Preview,True,434,275,159,2.27098068128484e-08,5.6774517032121e-07,True

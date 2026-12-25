@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
 """
+HISTORICAL REVIEW SNAPSHOT — not the final source-linked implementation.
+
+This file predates the corrected CRC source-key audit and must not be used for
+final manuscript numbers. It will be replaced in the publication release.
+
 ODBB contamination / recency robustness analysis (Supplementary S8).
 Reproducible: reads the authoritative 9-model scoring run (scores_v6) plus the
 CRC publication years indexed in the manuscript's Supplementary S4. Produces

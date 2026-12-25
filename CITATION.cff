@@ -1,9 +1,10 @@
 cff-version: 1.2.0
 title: "ODBB: Oncology Decision Boundary Benchmark"
-message: "If you use this benchmark or scorer, please cite the npj Digital Medicine paper."
+message: "If you use the ODBB workflow, scorer, or sanitized benchmark data, please cite the ODBB manuscript."
 type: dataset
-version: "1.0.0"
-date-released: "2026-06-02"
+version: "2.0.0"
+repository-code: "https://github.com/dcszhang/Benchmark"
+license: MIT
 authors:
   - family-names: Zhang
     given-names: Sheng
@@ -18,15 +19,21 @@ authors:
     given-names: Zhiwei
     orcid: "https://orcid.org/0000-0001-6659-3484"
   - family-names: Wang
-    given-names: YoSean
+    given-names: Yu YoSean
     orcid: "https://orcid.org/0000-0001-9764-0546"
 preferred-citation:
   type: article
-  title: "Forty-two percent of oncology decision points defeat all frontier LLMs: mapping a collective capability boundary in clinical reasoning"
-  journal: "npj Digital Medicine"
+  title: "ODBB: a benchmark for evaluating large language models at decision points in oncology guidelines"
+  authors:
+    - family-names: Zhang
+      given-names: Sheng
+    - family-names: Li
+      given-names: Jinming
+    - family-names: Chen
+      given-names: Wangyang
+    - family-names: Bao
+      given-names: Zhiwei
+    - family-names: Wang
+      given-names: Yu YoSean
+  status: submitted
   year: 2026
-  doi: "[TO BE FILLED ON ACCEPTANCE]"
-identifiers:
-  - type: doi
-    value: "[ZENODO DOI TO BE FILLED]"
-    description: "Zenodo archive of 1.0.0"

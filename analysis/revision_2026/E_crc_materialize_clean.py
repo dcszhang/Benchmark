@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
 """
+HISTORICAL REVIEW SNAPSHOT — not the final source-linked implementation.
+
+This file predates the corrected CRC source-key audit and must not be used for
+final manuscript numbers. It will be replaced in the publication release.
+
 Materialize the CRC cleaning (R2 #1/#5/#7). Model-BLIND, documented.
 Removal set = objective defects (empty/placeholder gold, non-CRC primary,
 audit-flagged) + 10 ambiguous items confirmed non-CRC / contaminated-gold on

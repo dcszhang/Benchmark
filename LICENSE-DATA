@@ -1,7 +1,17 @@
-Creative Commons Attribution-NonCommercial 4.0 International Public License
+Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-Data files in `data/` are licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC-BY-NC-4.0).
+Eligible author-produced data files released in `data/` are licensed under
+the Creative Commons Attribution 4.0 International Public License.
 
-You may share and adapt the licensed material for noncommercial purposes, provided that you give appropriate credit, provide a link to the license, and indicate whether changes were made.
+You may share and adapt the licensed material for any purpose, provided that
+you give appropriate credit, provide a link to the license, and indicate if
+changes were made.
 
-License text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+License deed: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This license applies only to material that the ODBB authors are legally able
+to license. It does not apply to NCCN-derived benchmark items, NCCN gold
+answers, NCCN source guidelines or PDFs, third-party article full text, or any
+other third-party material. Those materials are not distributed in this
+repository.

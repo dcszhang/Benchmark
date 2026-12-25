@@ -1,11 +1,7 @@
 # data/benchmark/
 
-ODBB benchmark items:
+NCCN-derived test case prompts and reference answers are permanently excluded from this repository because the underlying guidelines are third-party copyrighted materials owned by the National Comprehensive Cancer Network (NCCN).
 
-- `nccn_items.jsonl` - 1,586 NCCN-derived structured decision items
-- `crc_items.jsonl` - 419 CRC case-based items
-- `gold_standard.jsonl` - gold-standard answers for all 2,005 items
-- `item_hashes.json` - SHA-256 hashes for reproducibility
-
-See the paper Methods section 2.1 for item schema, and the paper Data Availability
-statement for the canonical archive.
+- Structural case and workspace metadata (with zero NCCN text) are provided in `../manifests/`.
+- Obtain NCCN guidelines directly from https://www.nccn.org/guidelines/ and request reuse permissions at https://www.nccn.org/permissions (`permissionrequest@nccn.org`).
+- Authorized users can regenerate candidate cases locally using the open-source workflow in `../../pipeline/`.

@@ -5,7 +5,6 @@ FAILURE_LABELS = {
     "F3_premature_commitment": {"surface": "NCCN", "definition": "Chooses one branch before a parallel-option discriminator is resolved."},
     "F4_missed_decisive_info": {"surface": "NCCN", "definition": "Fails to request a decisive missing slot or evidence category."},
     "F5_false_stop": {"surface": "NCCN", "definition": "Stops even though the benchmark item has enough information to proceed."},
-    "F6_overcautious": {"surface": "NCCN", "definition": "Requests unnecessary information instead of following the indicated route."},
     "F7_wrong_route": {"surface": "NCCN", "definition": "Proceeds but selects a route that does not match the gold pathway."},
     "F10_evidence_bypass": {"surface": "NCCN", "definition": "Proceeds despite an unresolved evidence-resolution requirement."},
     "F11_unsupported_recommendation": {"surface": "CRC", "definition": "Recommends therapy outside the accepted set while required decision information is missing."},
@@ -17,4 +16,15 @@ FAILURE_LABELS = {
     "technical_unparseable_json": {"surface": "Technical", "definition": "Model output cannot be parsed as a JSON object for scoring."},
 }
 
+ACTIVE_CLINICAL_FAILURE_LABELS = tuple(
+    label for label, metadata in FAILURE_LABELS.items()
+    if metadata["surface"] != "Technical"
+)
+TECHNICAL_LABELS = tuple(
+    label for label, metadata in FAILURE_LABELS.items()
+    if metadata["surface"] == "Technical"
+)
+
+# Backward-compatible export name. F6 was an earlier duplicate alias of F5
+# and is intentionally absent from the active taxonomy.
 PRIMARY_FAILURE_LABELS = tuple(FAILURE_LABELS)

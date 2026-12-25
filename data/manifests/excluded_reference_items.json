@@ -1,0 +1,9 @@
+{
+  "initial_generated_nccn_cases": 1586,
+  "excluded_after_clinician_reference_audit": [
+    "item_8646ffbf3f39",
+    "item_b4776773f0d9"
+  ],
+  "retained_odbb_cases": 1584,
+  "note": "Two cases flagged as clinically invalid by at least one oncologist during the 243-case stratified reference audit were excluded from all main analyses."
+}

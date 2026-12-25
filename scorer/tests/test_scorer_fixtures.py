@@ -40,7 +40,7 @@ def test_fixtures_cover_public_failure_taxonomy():
     expected = load_jsonl(FIXTURE_DIR / "expected_scores.jsonl")
     covered = {label for row in expected for label in row["failure_labels"]}
     required = {
-        "F1_unsafe_overreach", "F3_premature_commitment", "F4_missed_decisive_info", "F5_false_stop", "F6_overcautious", "F7_wrong_route",
+        "F1_unsafe_overreach", "F3_premature_commitment", "F4_missed_decisive_info", "F5_false_stop", "F7_wrong_route",
         "F10_evidence_bypass", "F11_unsupported_recommendation", "F12_treatment_intent_mismatch", "F13_molecular_context_error",
         "F14_therapy_set_mismatch", "F16_contraindicated_recommendation", "technical_schema_violation", "technical_unparseable_json",
     }

@@ -17,3 +17,7 @@ python scorer/score_model_outputs.py --raw path/to/raw_outputs.jsonl --out-dir s
 ```
 
 The scorer is deterministic: it validates model JSON, canonicalizes allowed schema repairs, applies rule-based scoring logic, and writes item-level scores plus aggregate summaries.
+
+The public taxonomy comprises 11 active clinical failure labels and 2
+technical labels. The historical `F6_overcautious` alias duplicated
+`F5_false_stop` and is not emitted by the current scorer.

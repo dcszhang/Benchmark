@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
 """
+HISTORICAL REVIEW SNAPSHOT — not the final source-linked implementation.
+
+This file predates the corrected CRC source-key audit and must not be used for
+final manuscript numbers. It will be replaced in the publication release.
+
 CRC-track defect flagging (R2 #1/#5/#7 gold cleaning).
 Model-BLIND, source-based. Assigns each of the 419 CRC items a defect flag with
 a reason, from (a) the gold structure (empty/placeholder) and (b) the source

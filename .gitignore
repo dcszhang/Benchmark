@@ -39,7 +39,8 @@ scores/
 runs/
 *.tmp
 
-# NCCN-derived benchmark items are NOT redistributed (regenerate via pipeline; released on publication)
+# NCCN-derived benchmark items and guideline PDFs are NOT redistributed
+*.pdf
 data/benchmark/*.jsonl
 data/benchmark/*.json
 data/benchmark/*.csv

@@ -1,0 +1,37 @@
+scoring_mode,rank_a,model_a,rank_b,model_b,is_adjacent_rank_pair,correct_a,correct_b,diff_cases,exact_two_sided_p,holm_adjusted_p,holm_significant_0_05
+strict_one_to_one,1,Claude Sonnet 4.6,2,GLM-5.1,True,590,516,74,0.0004887346092914413,0.008308488357954502,True
+strict_one_to_one,1,Claude Sonnet 4.6,3,GLM-5,False,590,510,80,2.3248817995202842e-05,0.0005347228138896654,True
+strict_one_to_one,1,Claude Sonnet 4.6,4,Qwen 3.6-Plus,False,590,505,85,8.119430473252365e-05,0.001623886094650473,True
+strict_one_to_one,1,Claude Sonnet 4.6,5,MiniMax M2.7,False,590,500,90,0.00019625658658750655,0.0037288751451626245,True
+strict_one_to_one,1,Claude Sonnet 4.6,6,GPT-5.5,False,590,478,112,4.596058120914792e-05,0.0010111327866012543,True
+strict_one_to_one,1,Claude Sonnet 4.6,7,DeepSeek V4 Pro,False,590,440,150,1.659206105841804e-10,4.977618317525412e-09,True
+strict_one_to_one,1,Claude Sonnet 4.6,8,Gemini 2.5 Pro,False,590,365,225,2.9465319073551655e-13,1.0312861675743079e-11,True
+strict_one_to_one,1,Claude Sonnet 4.6,9,Gemini 3.1 Pro Preview,False,590,251,339,3.963843142607004e-16,1.4269835313385215e-14,True
+strict_one_to_one,2,GLM-5.1,3,GLM-5,True,516,510,6,0.7160369037592318,1.0,False
+strict_one_to_one,2,GLM-5.1,4,Qwen 3.6-Plus,False,516,505,11,0.6426827262171173,1.0,False
+strict_one_to_one,2,GLM-5.1,5,MiniMax M2.7,False,516,500,16,0.38913275206635234,1.0,False
+strict_one_to_one,2,GLM-5.1,6,GPT-5.5,False,516,478,38,0.1134116443949651,1.0,False
+strict_one_to_one,2,GLM-5.1,7,DeepSeek V4 Pro,False,516,440,76,0.00021023116398755093,0.0037841609517759167,True
+strict_one_to_one,2,GLM-5.1,8,Gemini 2.5 Pro,False,516,365,151,4.400135367177427e-08,1.1713405285718181e-06,True
+strict_one_to_one,2,GLM-5.1,9,Gemini 3.1 Pro Preview,False,516,251,265,1.119021542095311e-12,3.804673243124057e-11,True
+strict_one_to_one,3,GLM-5,4,Qwen 3.6-Plus,True,510,505,5,0.8347609659540467,1.0,False
+strict_one_to_one,3,GLM-5,5,MiniMax M2.7,False,510,500,10,0.6387993778671728,1.0,False
+strict_one_to_one,3,GLM-5,6,GPT-5.5,False,510,478,32,0.24055529425914735,1.0,False
+strict_one_to_one,3,GLM-5,7,DeepSeek V4 Pro,False,510,440,70,0.0005923253987134558,0.009477206379415293,True
+strict_one_to_one,3,GLM-5,8,Gemini 2.5 Pro,False,510,365,145,4.338298253969697e-08,1.1713405285718181e-06,True
+strict_one_to_one,3,GLM-5,9,Gemini 3.1 Pro Preview,False,510,251,259,7.779270283503337e-12,2.567159193556101e-10,True
+strict_one_to_one,4,Qwen 3.6-Plus,5,MiniMax M2.7,True,505,500,5,0.8584341578071957,1.0,False
+strict_one_to_one,4,Qwen 3.6-Plus,6,GPT-5.5,False,505,478,27,0.31749281275469143,1.0,False
+strict_one_to_one,4,Qwen 3.6-Plus,7,DeepSeek V4 Pro,False,505,440,65,0.006084558400431206,0.07301470080517447,False
+strict_one_to_one,4,Qwen 3.6-Plus,8,Gemini 2.5 Pro,False,505,365,140,3.4895788303401787e-07,8.723947075850447e-06,True
+strict_one_to_one,4,Qwen 3.6-Plus,9,Gemini 3.1 Pro Preview,False,505,251,254,1.7867707313712344e-11,5.538989267250827e-10,True
+strict_one_to_one,5,MiniMax M2.7,6,GPT-5.5,True,500,478,22,0.44694847480377103,1.0,False
+strict_one_to_one,5,MiniMax M2.7,7,DeepSeek V4 Pro,False,500,440,60,0.00325498736825125,0.0455698231555175,True
+strict_one_to_one,5,MiniMax M2.7,8,Gemini 2.5 Pro,False,500,365,135,2.7768176718012683e-06,6.664362412323044e-05,True
+strict_one_to_one,5,MiniMax M2.7,9,Gemini 3.1 Pro Preview,False,500,251,249,1.6632029087304545e-11,5.322249307937454e-10,True
+strict_one_to_one,6,GPT-5.5,7,DeepSeek V4 Pro,True,478,440,38,0.16384340075480708,1.0,False
+strict_one_to_one,6,GPT-5.5,8,Gemini 2.5 Pro,False,478,365,113,0.0011078317744903643,0.016617476617355464,True
+strict_one_to_one,6,GPT-5.5,9,Gemini 3.1 Pro Preview,False,478,251,227,1.5114448692621352e-08,4.383190120860192e-07,True
+strict_one_to_one,7,DeepSeek V4 Pro,8,Gemini 2.5 Pro,True,440,365,75,0.004236388663002799,0.05507305261903639,False
+strict_one_to_one,7,DeepSeek V4 Pro,9,Gemini 3.1 Pro Preview,False,440,251,189,2.743570920449301e-08,7.681998577258042e-07,True
+strict_one_to_one,8,Gemini 2.5 Pro,9,Gemini 3.1 Pro Preview,True,365,251,114,5.258820594633562e-05,0.001104352324873048,True

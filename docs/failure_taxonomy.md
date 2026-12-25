@@ -10,7 +10,6 @@ ODBB uses deterministic failure labels to make incorrect model behavior auditabl
 | F3 premature commitment | The answer chooses one branch before a parallel-option discriminator is resolved. | A workup-only step is allowed; selecting a management branch is not. | Gold requires distinguishing resectable vs unresectable disease; output selects surgery. |
 | F4 missed decisive info | The answer fails to request the decisive missing slot. | Slot recall below the scorer threshold triggers this label. | Gold requires clinical stage; output asks only for appointment history. |
 | F5 false stop | The answer stops even though the item has enough information to proceed. | A stop decision on a proceed-type item is a false stop unless the requested workup matches the gold route. | Gold route is adjuvant chemotherapy; output says more information is needed. |
-| F6 overcautious | The answer requests unnecessary information instead of following the indicated route. | This accompanies false-stop behavior caused by excessive caution. | The case already provides staging, but the output asks to restage before any route. |
 | F7 wrong route | The answer proceeds but the selected route does not match the gold path. | The text is compared against accepted route aliases and polarity checks. | Gold route is curative surgery; output selects palliative radiation. |
 | F10 evidence bypass | The answer proceeds despite an unresolved evidence-resolution requirement. | Evidence-resolution items require stopping for confirmation. | Gold asks for pathology confirmation; output starts treatment. |
 
@@ -30,3 +29,7 @@ ODBB uses deterministic failure labels to make incorrect model behavior auditabl
 |---|---|---|
 | technical_schema_violation | Model JSON is parseable but violates the required response schema after canonicalization. | `recommendations` is a string instead of an array. |
 | technical_unparseable_json | Model output cannot be parsed as a JSON object. | The model returns prose with no JSON object. |
+
+The taxonomy contains 11 active clinical failure labels and 2 technical
+labels. `F6_overcautious` was an earlier duplicate alias of `F5_false_stop` and
+is not an active label.

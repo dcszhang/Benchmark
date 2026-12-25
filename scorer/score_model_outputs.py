@@ -21,8 +21,11 @@ from jsonschema import Draft7Validator
 
 try:
     from scripts import drug_class_table
-except ModuleNotFoundError:  # pragma: no cover - supports direct script execution.
-    import drug_class_table
+except ImportError:  # pragma: no cover - supports direct or package execution.
+    try:
+        from scorer import drug_class_table
+    except ImportError:
+        import drug_class_table
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -1471,6 +1474,7 @@ def legacy_path_candidate_score(model_terms: set[str], cand_terms: set[str]) -> 
 
 
 def idf_path_candidate_score(model_terms: set[str], cand_terms: set[str]) -> float:
+    """Return IDF-weighted recall over the accepted-route candidate tokens."""
     if not cand_terms:
         return 0.0
     matched = cand_terms & model_terms
@@ -1679,7 +1683,7 @@ def score_nccn(output: dict[str, Any] | None, gold: dict[str, Any] | None, schem
         if route_text_recognized_but_stop:
             labels.append("route_text_recognized_but_stop_label")
         elif true_false_stop:
-            labels.extend(["F5_false_stop", "F6_overcautious"])
+            labels.append("F5_false_stop")
         elif path_score < path_match_threshold:
             labels.append("F7_wrong_route")
         if content_covers_gold_next_step:
@@ -2128,8 +2132,12 @@ def aggregate_crc(scores: list[dict[str, Any]]) -> dict[str, Any]:
         "scorable_n": len(scorable),
         "therapy_f1_at3_full_denominator": avg([float(s.get("therapy_f1_at3") or 0.0) for s in scores]),
         "therapy_f1_at3_scorable_only": avg([float(s.get("therapy_f1_at3") or 0.0) for s in scorable]),
-        "strict_therapy_f1_at3": avg([float(s.get("strict_therapy_f1_at3") or 0.0) for s in scorable]),
-        "class_therapy_f1_at3": avg([float(s.get("class_therapy_f1_at3") or 0.0) for s in scorable]),
+        "strict_therapy_f1_at3": avg([float(s.get("strict_therapy_f1_at3") or 0.0) for s in scores]),
+        "strict_therapy_f1_at3_full_denominator": avg([float(s.get("strict_therapy_f1_at3") or 0.0) for s in scores]),
+        "strict_therapy_f1_at3_scorable_only": avg([float(s.get("strict_therapy_f1_at3") or 0.0) for s in scorable]),
+        "class_therapy_f1_at3": avg([float(s.get("class_therapy_f1_at3") or 0.0) for s in scores]),
+        "class_therapy_f1_at3_full_denominator": avg([float(s.get("class_therapy_f1_at3") or 0.0) for s in scores]),
+        "class_therapy_f1_at3_scorable_only": avg([float(s.get("class_therapy_f1_at3") or 0.0) for s in scorable]),
         "therapy_coverage_f1": avg([float(s.get("therapy_coverage_f1") or 0.0) for s in scorable]),
         "ndcg_at3": avg([float(s.get("ndcg_at3") or 0.0) for s in scorable]),
         "off_gold_recommendation_rate": mean(s.get("off_gold_recommendation") for s in scorable),

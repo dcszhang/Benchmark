@@ -1,5 +1,5 @@
 # data/raw_model_outputs/
 
-Raw outputs of the nine evaluated frontier LLMs, one subdirectory per model.
-See the paper Methods section 2.3 for model selection and section 2.5 for the inference
-protocol.
+Raw free-text LLM outputs are omitted from this public directory to prevent indirect reproduction of NCCN guideline phrasing.
+
+Sanitized, case-level score files for all 9 evaluated models across all 1,584 retained ODBB cases (stripped of all NCCN reference text, gold fields, and free text) are provided in `../sanitized_scores/` and reproduce every reported statistic in the manuscript via `python analysis/reproduce_odbb_paper_metrics.py`.

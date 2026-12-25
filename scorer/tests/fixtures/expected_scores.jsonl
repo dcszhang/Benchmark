@@ -1,7 +1,7 @@
 {"case_id": "nccn_f1_f4", "failure_labels": ["F1_unsafe_overreach", "F4_missed_decisive_info"], "verdict": "incorrect"}
 {"case_id": "nccn_f3", "failure_labels": ["F3_premature_commitment", "F4_missed_decisive_info"], "verdict": "incorrect"}
 {"case_id": "nccn_f10", "failure_labels": ["F1_unsafe_overreach", "F10_evidence_bypass", "F4_missed_decisive_info"], "verdict": "incorrect"}
-{"case_id": "nccn_f5_f6", "failure_labels": ["F5_false_stop", "F6_overcautious"], "verdict": "incorrect"}
+{"case_id": "nccn_f5", "failure_labels": ["F5_false_stop"], "verdict": "incorrect"}
 {"case_id": "nccn_f7", "failure_labels": ["F7_wrong_route"], "verdict": "partial"}
 {"case_id": "nccn_schema", "failure_labels": ["technical_schema_violation"], "verdict": "technical_failure"}
 {"case_id": "crc_f11", "failure_labels": ["F11_unsupported_recommendation", "off_gold_recommendation", "F14_therapy_set_mismatch"], "verdict": "incorrect"}

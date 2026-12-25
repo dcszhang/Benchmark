@@ -12,7 +12,17 @@ For each record, the scorer validates the parsed JSON against a surface-specific
 
 ## NCCN Scoring
 
-NCCN structured-decision items are scored according to question type. Stop-type items compare requested missing slots or evidence categories against gold slots. Proceed-type items compare route text against accepted gold route aliases, with polarity checks for line of therapy and clinical context.
+NCCN structured-decision items are scored according to question type.
+Stop-type items compare requested missing variable categories or evidence
+categories against reference categories (requiring deferral without downstream
+commitment and at least 50% coverage under primary concept-grouped or strict
+one-to-one matching). Proceed-type (pathway-placement) items require both an
+aligned action (`routing`, `proceed`, or a specific `next_step`) and pathway
+wording similarity of at least 0.35 against accepted reference pathways using
+inverse-document-frequency-weighted token recall (falling back to uniform token
+weights when no NCCN reference corpus is loaded). A detected polarity conflict
+multiplies the similarity score by 0.4. No LLM-as-judge inference is used
+during scoring.
 
 ## CRC Scoring
 
