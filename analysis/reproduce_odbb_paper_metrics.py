@@ -209,6 +209,51 @@ def main() -> None:
     print(f"Clinician reference audit: {both_valid}/243 both valid, {both_invalid} both invalid, kappa={ref_kappa:.3f}")
     print(f"Clinician scorer review: {agree_adj}/{len(eval_adj)} ({100*agree_adj/len(eval_adj):.1f}%), disagreements={up_adj} upgraded + {down_adj} downgraded")
 
+    # 7. Additional sensitivity checks (PABAK/AC1, leave-one-model-out ODBB-Core, task-reversal P values)
+    po_ref = (both_valid + both_invalid) / len(ref_rows)
+    pabak_ref = 2.0 * po_ref - 1.0
+    p_valid = (2 * both_valid + 1) / (2 * len(ref_rows))
+    pe_ac1 = 2.0 * p_valid * (1.0 - p_valid)
+    ac1_ref = (po_ref - pe_ac1) / (1.0 - pe_ac1)
+    assert abs(pabak_ref - 0.9918) < 0.001 and abs(ac1_ref - 0.9958) < 0.001
+
+    lomo_accs = []
+    for s in slugs:
+        others = [o for o in slugs if o != s]
+        lomo_ids = [i for i in cases if 1 <= sum(1 for o in others if scores[o][i]["score"]["verdict"] == "correct") <= 7]
+        acc_l = 100.0 * sum(1 for i in lomo_ids if scores[s][i]["score"]["verdict"] == "correct") / len(lomo_ids)
+        lomo_accs.append((s, len(lomo_ids), acc_l))
+    lomo_order = [x[0] for x in sorted(lomo_accs, key=lambda x: -x[2])]
+    assert lomo_order[:4] == slugs[:4] and lomo_order[6:] == slugs[6:] and set(lomo_order[4:6]) == set(slugs[4:6])
+    assert abs(lomo_accs[0][2] - 58.5) < 0.1 and abs(lomo_accs[-1][2] - 22.2) < 0.1
+
+    def exact_ws_p(item_ids: list[str], sa: str, sb: str) -> float:
+        by_ws: dict[str, int] = defaultdict(int)
+        for i in item_ids:
+            by_ws[cases[i]["workspace_id"]] += (
+                (1 if scores[sa][i]["score"]["verdict"] == "correct" else 0)
+                - (1 if scores[sb][i]["score"]["verdict"] == "correct" else 0)
+            )
+        diffs = [abs(d) for d in by_ws.values() if d != 0]
+        obs = abs(sum(by_ws.values()))
+        dp: dict[int, int] = {0: 1}
+        for d in diffs:
+            ndp: dict[int, int] = defaultdict(int)
+            for s_v, cnt in dp.items():
+                ndp[s_v + d] += cnt
+                ndp[s_v - d] += cnt
+            dp = ndp
+        return sum(cnt for s_v, cnt in dp.items() if abs(s_v) >= obs) / (1 << len(diffs))
+
+    ev_ids = [i for i, m in cases.items() if m["task_type"] == "Requesting supporting evidence"]
+    sec_ids = [i for i, m in cases.items() if m["task_type"] == "Choosing the next guideline section"]
+    p_ev = exact_ws_p(ev_ids, "anthropic_claude-sonnet-4_6", "minimax_minimax-m2_7")
+    p_sec = exact_ws_p(sec_ids, "anthropic_claude-sonnet-4_6", "minimax_minimax-m2_7")
+    assert abs(p_ev - 0.0103) < 0.001 and abs(p_sec - 0.0027) < 0.0005
+    print(f"Reference audit prevalence-adjusted: PABAK={pabak_ref:.3f}, Gwet AC1={ac1_ref:.3f}")
+    print(f"Leave-one-model-out ODBB-Core: {lomo_accs[-1][2]:.1f}%-{lomo_accs[0][2]:.1f}% (ordering preserved except 0.02 pp tie at 53.2% between GPT-5.5 and Qwen 3.6-Plus)")
+    print(f"Claude vs MiniMax task reversal workspace sign-flip: evidence P={p_ev:.4f}, section P={p_sec:.4f}")
+
     print("\nALL MANUSCRIPT METRICS VERIFIED SUCCESSFULLY FROM SANITIZED data/.")
 
 

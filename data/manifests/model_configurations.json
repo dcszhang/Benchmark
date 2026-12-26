@@ -12,7 +12,8 @@
     "reasoning_parameter": null,
     "n_evaluated_cases": 1584,
     "technical_schema_errors_t1": 1,
-    "technical_unparseable_errors_t2": 0
+    "technical_unparseable_errors_t2": 0,
+    "provider_length_truncations": 0
   },
   {
     "slug": "minimax_minimax-m2_7",
@@ -30,7 +31,8 @@
     },
     "n_evaluated_cases": 1584,
     "technical_schema_errors_t1": 0,
-    "technical_unparseable_errors_t2": 30
+    "technical_unparseable_errors_t2": 30,
+    "provider_length_truncations": 21
   },
   {
     "slug": "z-ai_glm-5",
@@ -48,7 +50,8 @@
     },
     "n_evaluated_cases": 1584,
     "technical_schema_errors_t1": 0,
-    "technical_unparseable_errors_t2": 3
+    "technical_unparseable_errors_t2": 3,
+    "provider_length_truncations": 0
   },
   {
     "slug": "z-ai_glm-5_1",
@@ -66,7 +69,8 @@
     },
     "n_evaluated_cases": 1584,
     "technical_schema_errors_t1": 0,
-    "technical_unparseable_errors_t2": 0
+    "technical_unparseable_errors_t2": 0,
+    "provider_length_truncations": 0
   },
   {
     "slug": "openai_gpt-5_5",
@@ -84,7 +88,8 @@
     },
     "n_evaluated_cases": 1584,
     "technical_schema_errors_t1": 1,
-    "technical_unparseable_errors_t2": 0
+    "technical_unparseable_errors_t2": 0,
+    "provider_length_truncations": 0
   },
   {
     "slug": "qwen_qwen3_6-plus",
@@ -102,7 +107,8 @@
     },
     "n_evaluated_cases": 1584,
     "technical_schema_errors_t1": 0,
-    "technical_unparseable_errors_t2": 0
+    "technical_unparseable_errors_t2": 0,
+    "provider_length_truncations": 0
   },
   {
     "slug": "deepseek_deepseek-v4-pro",
@@ -120,7 +126,8 @@
     },
     "n_evaluated_cases": 1584,
     "technical_schema_errors_t1": 0,
-    "technical_unparseable_errors_t2": 10
+    "technical_unparseable_errors_t2": 10,
+    "provider_length_truncations": 1
   },
   {
     "slug": "google_gemini-2_5-pro",
@@ -138,7 +145,8 @@
     },
     "n_evaluated_cases": 1584,
     "technical_schema_errors_t1": 0,
-    "technical_unparseable_errors_t2": 0
+    "technical_unparseable_errors_t2": 0,
+    "provider_length_truncations": 0
   },
   {
     "slug": "google_gemini-3_1-pro-preview",
@@ -156,6 +164,7 @@
     },
     "n_evaluated_cases": 1584,
     "technical_schema_errors_t1": 0,
-    "technical_unparseable_errors_t2": 0
+    "technical_unparseable_errors_t2": 0,
+    "provider_length_truncations": 0
   }
 ]
